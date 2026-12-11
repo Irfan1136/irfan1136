@@ -1,212 +1,60 @@
-\<!-- HEADER -->
-
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Mohamed%20Irfan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Aspiring%20AI%20Engineer&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=Mohamed%20Irfan\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Python%20Developer%20%7C%20Aspiring%20AI%20Engineer\&descAlignY=60\&descSize=18)" width="100%"/>
-
-\<a href="[https://github.com/Irfan1136](https://github.com/Irfan1136)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Exploring+Generative+AI+%26+LLMs;Python+%7C+FastAPI+%7C+AI+Development;Turning+Ideas+Into+Real+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Practical+Software+Solutions;Exploring+Generative+AI+%26+LLMs;Python+%7C+FastAPI+%7C+AI+Development;Turning+Ideas+Into+Real+Applications)" />
-\</a>
-
-\<br/>
-
-\<a href="[https://github.com/Irfan1136](https://github.com/Irfan1136)">
-\<img src="[https://img.shields.io/badge/GitHub-Irfan1136-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Irfan1136-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://irfan1136.github.io/portfolio11/](https://irfan1136.github.io/portfolio11/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/mohamed-irfan-m-129315290/](https://www.linkedin.com/in/mohamed-irfan-m-129315290/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-\</a>
-
-\</div>
-
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mohamed%20Irfan%20M&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Graduate%20%7C%20Full%20Stack%20%26%20Gen-AI%20Developer&descAlignY=58&descSize=17" width="100%"/>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=560&lines=Building+and+shipping+live+web+apps;Exploring+LLMs+%26+Generative+AI;President+%40+Student+Developer+Club;Open+to+entry-level+roles" alt="Typing SVG" />
+</a>
+<br/>
+![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+![Teclipse](https://img.shields.io/badge/Teclipse-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white)
+</div>
 ---
-
-## 👨‍💻 About Me
-
-Hi! I'm **Mohamed Irfan**, a 2026 Computer Science & Engineering graduate interested in building intelligent applications and practical software solutions.
-
-- 🤖 Exploring **Generative AI, LLMs and AI-powered applications**.
-- 🐍 Working with **Python and software development**.
-- 🚀 Built **RepoChat**, an AI-powered GitHub repository assistant.
-- 🌐 Experienced in developing and deploying web applications.
-- 📚 Continuously learning emerging AI technologies.
-- 🎯 Interested in Junior AI Developer, GenAI Developer and Python Developer opportunities.
-
-**My goal:** Build technology that solves real-world problems.
-
+👋 About Me
+🎓 B.E. Computer Science & Engineering graduate (2026), Al-Ameen Engineering College, Erode
+🧑‍💻 Solo developer building under Teclipse and Hamza IR Solutions
+🏢 Ex-intern, Full Stack Python at YardStick Digital Solutions (Feb–Apr 2026)
+🤖 Currently exploring LLMs, RAG and Generative AI apps
+👥 President, Student Developer Club · Secretary, CSE Department Association
+🎯 Looking for entry-level Gen-AI / Python / Web Developer roles
+📍 Erode, Tamil Nadu, India
 ---
-
-## 🛠️ Tech Stack
-
-### Programming & Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,html,css,js,react,fastapi](https://skillicons.dev/icons?i=python,html,css,js,react,fastapi)" />
-\</p>
-
-### AI & Data
-
-\<p> \<img src="[https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/LLMs-20232A?style=for-the-badge](https://img.shields.io/badge/LLMs-20232A?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \</p>
-
-### Database, Tools & Platforms
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=firebase,mysql,git,github,linux,vscode](https://skillicons.dev/icons?i=firebase,mysql,git,github,linux,vscode)" />
-\</p>
-
-### Data Visualization
-
-\<p>
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>
-\</p>
-
+🛠️ Tech Stack
+<div align="center">
+![HTML](https://skillicons.dev/icons?i=html,css,js,react,python,fastapi,flutter,firebase&perline=8)
+![Tools](https://skillicons.dev/icons?i=git,github,linux,vercel,mysql,pandas,numpy,tailwind&perline=8)
+</div>
+Area	Skills
+Frontend	HTML, CSS, JavaScript, React.js, Tailwind, Flutter, UI/UX
+Backend	Python, FastAPI, Firebase (Firestore, Auth), Vercel serverless
+AI / Data	LLMs, Generative AI, NumPy, Pandas, Power BI, Tableau
+Tools	Git, GitHub, Linux, SQL
 ---
-
-## 🚀 Featured Projects
-
-\<table>
-\<tr>
-\<td width="50%">
-
-### 🤖 RepoChat
-
-**AI-Powered GitHub Repository Assistant**
-
-An AI-powered application that allows developers to interact with GitHub repositories using natural language.
-
-- Gemini API integration
-- Repository understanding
-- Context-aware AI conversations
-- Codebase exploration
-
-\<a href="[https://repochat-11.vercel.app/](https://repochat-11.vercel.app/)">Live Demo\</a>
-
-\</td>
-\<td width="50%">
-
-### 🌐 Teclipse Education Hub
-
-**Business & Education Platform**
-
-A full-stack web platform with:
-
-- Firebase Firestore
-- Admin dashboard
-- Testimonials management
-- Achievement carousel
-- Responsive interface
-
-\<a href="[https://irfan1136.github.io/Teclipse-Education-Hub/](https://irfan1136.github.io/Teclipse-Education-Hub/)">Live Demo\</a>
-
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%">
-
-### 🩸 SEVAGAN
-
-**Blood Donor Connect Platform**
-
-A platform connecting blood donors and recipients.
-
-- Firebase authentication
-- Donor discovery
-- District-based search
-- Automated SMS alerts
-
-\<a href="[http://irfan1136.github.io/sevagan36/](http://irfan1136.github.io/sevagan36/)">Live Demo\</a>
-
-\</td> \<td width="50%">
-
-### ⚽ Turf Booking Platform
-
-**Online Sports Turf Booking**
-
-A web-based booking platform featuring:
-
-- Time-slot selection
-- Booking confirmation
-- Online booking interface
-- Responsive design
-
-\</td> \</tr> \</table>
-
+🚀 Featured Projects
+Project	What it does	Stack
+🤖 REPOCHAT	AI assistant to chat with any GitHub repo in natural language: understands code, explores files, gives context-aware answers	Python, LLMs
+🌐 Teclipse	Full-stack business platform with authenticated admin panel and testimonial/achievement carousel	Firebase, Vercel, React
+🩸 Sevagan	Blood donor connect platform: OTP login, automated SMS alerts for fast emergency donor discovery	Firebase, JavaScript
+⚽ Turf Booking	Role-based booking platform (admin / owner / user) with live slot selection and instant confirmation	React, Firebase
+🚌 FindMyBus	Tamil Nadu bus tracking product	Web, Maps
+> 📌 Check my pinned repositories for source code and live demos.
 ---
-
-## 🌱 Currently Exploring
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Mohamed Irfan"
-        self.role = "Aspiring AI Developer"
-
-        self.interests = [
-            "Generative AI",
-            "Large Language Models",
-            "Python Development",
-            "AI-powered Applications",
-            "Software Engineering"
-        ]
-
-        self.current_focus = [
-            "PyTorch",
-            "LLM Applications",
-            "RAG",
-            "AI Development"
-        ]
-
-    def goal(self):
-        return "Build useful technology that solves real problems."
-
-
-me = Developer()
-print(me.goal())
-```
-
+🏆 Achievements
+🥇 1st Prize: PPT Presentation & Project Expo (College level)
+🥈 2nd Prize: Project Fiesta, Engineers' Day, Al-Ameen Engineering College
+💻 Participant: AIM'25 Hackathon, Infynd Pvt. Ltd., Coimbatore
+📜 Certifications
+`Generative AI (IBM)` · `React.js (Udemy)` · `JavaScript (Udemy)` · `HTML & CSS (Udemy)` · `Power BI (Udemy)` · `Brackets (EC-Council)`
 ---
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Irfan1136&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Irfan1136\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Irfan1136&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Irfan1136\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Irfan1136&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Irfan1136\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
-
+📊 GitHub Stats
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=irfan1136&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irfan1136&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=irfan1136&theme=tokyonight&hide_border=true" />
+</div>
 ---
-
-## 🐍 Contribution Activity
-
-\<div align="center">
-
-
-
-\</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm open to connecting with developers, recruiters and technology enthusiasts.
-
-\<p align="center"> \<a href="mailto\:mohamedirfan3605\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/mohamed-irfan-m-129315290/](https://www.linkedin.com/in/mohamed-irfan-m-129315290/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Mohamed_Irfan-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Mohamed_Irfan-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a> \<a href="[https://irfan1136.github.io/portfolio11/](https://irfan1136.github.io/portfolio11/)"> \<img src="[https://img.shields.io/badge/Portfolio-Explore-2C5364?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Portfolio-Explore-2C5364?style=for-the-badge\&logo=googlechrome)"/> \</a> \</p>
-
-\<div align="center">
-
-### 💡 "Building today, innovating tomorrow."
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)"/>
-
-\</div>
+📫 Let's Connect
+I'm open to internships, entry-level roles and collaborations. If you have something interesting in web or Gen-AI, reach out!
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
+</div>
