@@ -21,7 +21,7 @@
 
 ![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-E11D48?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=161b22)
 &nbsp;
-![Role](https://img.shields.io/badge/ROLE-SOFTWARE_%7C_GEN--AI-F8FAFC?style=for-the-badge&logo=openai&logoColor=0d1117&labelColor=161b22)
+![Role](https://img.shields.io/badge/ROLE-SOFTWARE_%7C_GEN--AI-F8FAFC?style=for-the-badge&logo=probot&logoColor=0d1117&labelColor=161b22)
 &nbsp;
 ![Views](https://komarev.com/ghpvc/?username=irfan1136&label=PROFILE+VIEWS&color=E11D48&labelColor=161b22&style=for-the-badge)
 
@@ -60,17 +60,17 @@
 
 **Backend, AI & Data**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,firebase,mysql,pytorch,tensorflow&amp;theme=dark" alt="Backend AI Icons" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" title="NumPy" alt="NumPy" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" title="Pandas" alt="Pandas" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="48" height="48" title="LLMs & RAG" alt="LLMs & RAG" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg" width="48" height="48" title="Generative AI" alt="Generative AI" />
 
 <br/><br/>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" title="NumPy" alt="NumPy" />
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" title="Pandas" alt="Pandas" />
-&nbsp;&nbsp;
-![LLMs & RAG](https://img.shields.io/badge/LLMs_%26_RAG-E11D48?style=for-the-badge&amp;logo=openai&amp;logoColor=white)
-&nbsp;&nbsp;
-![Generative AI](https://img.shields.io/badge/Generative_AI-F8FAFC?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=0d1117)
+<img src="https://skillicons.dev/icons?i=python,fastapi,firebase,mysql,pytorch,tensorflow&amp;theme=dark" alt="Backend AI Icons" />
 
 <br/><br/>
 
@@ -184,7 +184,7 @@ Habit tracker structured around four seasonal arcs with a crimson/black UI and a
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.udemy.com/certificate/UC-a1932b27-25f9-47a6-bb4d-e4be0a159e47/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="46" height="46" title="Udemy — Power BI" alt="Power BI Certificate" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://learn.eccouncil.org/certificate/167df997-6b45-4c06-ae6b-5d2ef38466c0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/brackets/brackets-plain.svg" width="46" height="46" title="EC-Council — Brackets" alt="EC-Council Brackets Certificate" /></a>
+<a href="https://learn.eccouncil.org/certificate/167df997-6b45-4c06-ae6b-5d2ef38466c0"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/EC-Council_Logo.svg" width="52" height="46" title="EC-Council — Brackets" alt="EC-Council Certificate" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="46" height="46" title="Udemy — HTML & CSS" alt="HTML & CSS Certificate" />
 
