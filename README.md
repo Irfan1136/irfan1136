@@ -3,7 +3,7 @@
 <!-- RED, WHITE & OBSIDIAN ANIMATED HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,60:1f2937,100:e11d48&amp;height=235&amp;section=header&amp;text=Mohamed%20Irfan%20M&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=Software%20Developer%20%7C%20Python%20%7C%20Generative%20AI&amp;descAlignY=60&amp;descSize=19&amp;descColor=f8fafc" width="100%" alt="Mohamed Irfan M Banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2600&amp;pause=850&amp;color=F8FAFC&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=42&amp;lines=%3E_Building+Scalable+Software+with+Python%2C+React+%26+FastAPI;%3E_Architecting+LLMs%2C+RAG+Pipelines+%26+Generative+AI+Tools;%3E_Ex-President+%40+Student+Developer+Club+(2025%E2%80%9326);%3E_Open+to+Entry-Level+Software+%26+Gen-AI+Developer+Roles" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2600&amp;pause=850&amp;color=F8FAFC&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=42&amp;lines=%3E_Building+Scalable+Software+%26+Intelligent+AI+Products;%3E_Architecting+LLMs%2C+RAG+Pipelines+%26+Developer+Tools;%3E_Ex-President+%40+Student+Developer+Club+(2025%E2%80%9326);%3E_Open+to+Entry-Level+Software+%26+Gen-AI+Developer+Roles" alt="Typing Animation" />
 
 <br/>
 
@@ -42,9 +42,9 @@
 ## ⚡ About
 
 > **Engineering Practical Software & Generative AI Products.**  
-> I am a Computer Science & Engineering graduate (2026) passionate about building scalable, user-centric software applications and intelligent AI workflows. With hands-on industry experience from my Full Stack Python internship at **YardStick Digital Solutions**, I specialize in designing RESTful backends with **Python & FastAPI**, responsive frontends with **React.js**, and serverless cloud architectures using **Firebase & Vercel**.  
+> I am a Computer Science & Engineering graduate (2026) driven by building reliable, user-focused software applications and intelligent AI workflows. Through my industry internship at **YardStick Digital Solutions**, I gained hands-on experience designing, debugging, and shipping production web features from end to end.  
 >  
-> Beyond software engineering, I actively explore **Large Language Models (LLMs)** and **Retrieval-Augmented Generation (RAG)** to create developer tools like **RepoChat**. As the **Ex-President of the Student Developer Club (2025–26)** and **Ex-Secretary of the CSE Department Association**, I led technical workshops, mentored student cohorts, and organized department-wide hackathons and project expos.
+> Beyond core software engineering, I focus on turning emerging AI capabilities into everyday developer and business tools—such as **RepoChat**, an AI assistant for exploring codebases in plain English. As the **Ex-President of the Student Developer Club (2025–26)** and **Ex-Secretary of the CSE Department Association**, I led technical workshops, mentored peer cohorts, and organized campus-wide hackathons and project expos.
 
 ---
 
@@ -80,9 +80,9 @@
 
 <br/><br/>
 
-![Power BI](https://img.shields.io/badge/Power_BI-E11D48?style=for-the-badge&amp;logo=chartdotjs&amp;logoColor=white)
-&nbsp;
-![Tableau](https://img.shields.io/badge/Tableau-F8FAFC?style=for-the-badge&amp;logo=apacheecharts&amp;logoColor=0d1117)
+<img src="https://img.shields.io/badge/-161b22?style=for-the-badge&amp;logo=chartdotjs&amp;logoColor=E11D48" height="36" title="Power BI" alt="Power BI Icon" />
+&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/-161b22?style=for-the-badge&amp;logo=apacheecharts&amp;logoColor=F8FAFC" height="36" title="Tableau" alt="Tableau Icon" />
 
 </div>
 
@@ -94,7 +94,7 @@
 Chat with any GitHub repository in plain English. Parses codebases, explores project files, and generates context-aware LLM responses.  
 <img src="https://skillicons.dev/icons?i=python,fastapi,vercel&amp;theme=dark" height="32" alt="RepoChat Icons" />
 &nbsp;&nbsp;
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&logo=vercel&logoColor=white)](https://repochat-11.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&amp;logo=vercel&amp;logoColor=white)](https://repochat-11.vercel.app/)
 
 <br/>
 
@@ -102,7 +102,7 @@ Chat with any GitHub repository in plain English. Parses codebases, explores pro
 Connects blood donors and recipients across cities with OTP authentication, Firebase real-time storage, and automated SMS alerts.  
 <img src="https://skillicons.dev/icons?i=html,css,js,firebase&amp;theme=dark" height="32" alt="Sevagan Icons" />
 &nbsp;&nbsp;
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&logo=github&logoColor=white)](https://irfan1136.github.io/sevagan36/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://irfan1136.github.io/sevagan36/)
 
 <br/>
 
@@ -110,7 +110,7 @@ Connects blood donors and recipients across cities with OTP authentication, Fire
 Full-stack platform built with Firebase Firestore, Vercel serverless functions, an authenticated admin panel, and a lightbox achievement gallery.  
 <img src="https://skillicons.dev/icons?i=react,firebase,vercel&amp;theme=dark" height="32" alt="Teclipse Icons" />
 &nbsp;&nbsp;
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://teclipse.in)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white)](https://teclipse.in)
 
 <br/>
 
@@ -157,33 +157,20 @@ Habit tracker structured around four seasonal arcs with a crimson/black UI and a
 
 ### 🎖️ Honors & Competitions
 
-![1st Prize](https://img.shields.io/badge/1ST_PRIZE-PPT_%26_Project_Expo-E11D48?style=for-the-badge&amp;logo=trophy&amp;logoColor=white&amp;labelColor=161b22)
-&nbsp;
-![2nd Prize](https://img.shields.io/badge/2ND_PRIZE-Project_Fiesta_(Engineers'_Day)-F8FAFC?style=for-the-badge&amp;logo=award&amp;logoColor=0d1117&amp;labelColor=161b22)
-&nbsp;
-![Hackathon](https://img.shields.io/badge/HACKATHON-AIM'25_Participant-E11D48?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white&amp;labelColor=161b22)
+* 🥇 **1st Prize — PPT Presentation & Project Expo** *(College-Level Technical Event)*
+* 🥈 **2nd Prize — Project Fiesta, Engineers' Day** *(Al-Ameen Engineering College)*
+* 💻 **Hackathon Participant — AIM'25** *(Infynd Pvt. Ltd.)*
 
 <br/>
 
-### 📜 Verified Certifications *(Click any badge to verify)*
+### 📜 Verified Certifications
 
-<div align="center">
-
-[![IBM Generative AI](https://img.shields.io/badge/IBM-Generative_AI-E11D48?style=for-the-badge&amp;logo=openai&amp;logoColor=white&amp;labelColor=161b22)](https://skills.yourlearning.ibm.com/certificate/share/425a8783a1ewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICI4ODMyMTI2UkVHIiwKICAib2JqZWN0SWQiIDogIlBMQU4tQkFFRkNDQUFENTIwIgp9607f14cb96-10)
-&nbsp;
-[![Udemy React.js](https://img.shields.io/badge/Udemy-React.js-F8FAFC?style=for-the-badge&amp;logo=react&amp;logoColor=0d1117&amp;labelColor=161b22)](https://www.udemy.com/certificate/UC-eaafda9f-3b19-4d42-8941-1be4018cae93/)
-&nbsp;
-[![Udemy JavaScript](https://img.shields.io/badge/Udemy-JavaScript-E11D48?style=for-the-badge&amp;logo=javascript&amp;logoColor=white&amp;labelColor=161b22)](https://www.udemy.com/certificate/UC-e4784877-0dd5-453c-aa13-95664ef2f270/)
-
-<br/>
-
-[![Udemy Power BI](https://img.shields.io/badge/Udemy-Power_BI-F8FAFC?style=for-the-badge&amp;logo=chartdotjs&amp;logoColor=0d1117&amp;labelColor=161b22)](https://www.udemy.com/certificate/UC-a1932b27-25f9-47a6-bb4d-e4be0a159e47/)
-&nbsp;
-[![EC-Council Brackets](https://img.shields.io/badge/EC--Council-Brackets-E11D48?style=for-the-badge&amp;logo=codeigniter&amp;logoColor=white&amp;labelColor=161b22)](https://learn.eccouncil.org/certificate/167df997-6b45-4c06-ae6b-5d2ef38466c0)
-&nbsp;
-![Udemy HTML & CSS](https://img.shields.io/badge/Udemy-HTML_%26_CSS-F8FAFC?style=for-the-badge&amp;logo=html5&amp;logoColor=0d1117&amp;labelColor=161b22)
-
-</div>
+* [![Verify](https://img.shields.io/badge/VERIFY-E11D48?style=flat-square&amp;logo=openai&amp;logoColor=white)](https://skills.yourlearning.ibm.com/certificate/share/425a8783a1ewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICI4ODMyMTI2UkVHIiwKICAib2JqZWN0SWQiIDogIlBMQU4tQkFFRkNDQUFENTIwIgp9607f14cb96-10) **Generative AI** — *IBM SkillsBuild*
+* [![Verify](https://img.shields.io/badge/VERIFY-E11D48?style=flat-square&amp;logo=react&amp;logoColor=white)](https://www.udemy.com/certificate/UC-eaafda9f-3b19-4d42-8941-1be4018cae93/) **React.js Development** — *Udemy*
+* [![Verify](https://img.shields.io/badge/VERIFY-E11D48?style=flat-square&amp;logo=javascript&amp;logoColor=white)](https://www.udemy.com/certificate/UC-e4784877-0dd5-453c-aa13-95664ef2f270/) **JavaScript Programming** — *Udemy*
+* [![Verify](https://img.shields.io/badge/VERIFY-E11D48?style=flat-square&amp;logo=chartdotjs&amp;logoColor=white)](https://www.udemy.com/certificate/UC-a1932b27-25f9-47a6-bb4d-e4be0a159e47/) **Power BI Data Analytics** — *Udemy*
+* [![Verify](https://img.shields.io/badge/VERIFY-E11D48?style=flat-square&amp;logo=codeigniter&amp;logoColor=white)](https://learn.eccouncil.org/certificate/167df997-6b45-4c06-ae6b-5d2ef38466c0) **Learn Brackets — Open Source Code Editor** — *EC-Council*
+* ![Completed](https://img.shields.io/badge/COMPLETED-161b22?style=flat-square&amp;logo=html5&amp;logoColor=F8FAFC) **HTML & CSS Web Design** — *Udemy*
 
 ---
 
