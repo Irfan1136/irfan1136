@@ -184,7 +184,7 @@ Habit tracker structured around four seasonal arcs with a crimson/black UI and a
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.udemy.com/certificate/UC-a1932b27-25f9-47a6-bb4d-e4be0a159e47/"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="46" height="46" title="Udemy — Power BI" alt="Power BI Certificate" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://learn.eccouncil.org/certificate/167df997-6b45-4c06-ae6b-5d2ef38466c0"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/EC-Council_Logo.svg" width="52" height="46" title="EC-Council — Brackets" alt="EC-Council Certificate" /></a>
+<a href="https://learn.eccouncil.org/certificate/167df997-6b45-4c06-ae6b-5d2ef38466c0"><img src="https://img.shields.io/badge/EC--Council-161b22?style=for-the-badge&amp;logo=shield&amp;logoColor=E11D48" height="42" title="EC-Council — Brackets" alt="EC-Council Certificate" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="46" height="46" title="Udemy — HTML & CSS" alt="HTML & CSS Certificate" />
 
