@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- BALANCED RED, WHITE & OBSIDIAN ANIMATED HEADER -->
+<!-- RED, WHITE & OBSIDIAN ANIMATED HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,60:1f2937,100:e11d48&amp;height=235&amp;section=header&amp;text=Mohamed%20Irfan%20M&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=Software%20Developer%20%7C%20Python%20%7C%20Generative%20AI&amp;descAlignY=60&amp;descSize=19&amp;descColor=f8fafc" width="100%" alt="Mohamed Irfan M Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2600&amp;pause=850&amp;color=F8FAFC&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=42&amp;lines=%3E_Building+Scalable+Software+with+Python%2C+React+%26+FastAPI;%3E_Architecting+LLMs%2C+RAG+Pipelines+%26+Generative+AI+Tools;%3E_Ex-President+%40+Student+Developer+Club+(2025%E2%80%9326);%3E_Open+to+Entry-Level+Software+%26+Gen-AI+Developer+Roles" alt="Typing Animation" />
@@ -48,36 +48,41 @@
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <b>Frontend & UI</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,flutter,figma&amp;theme=dark" alt="Frontend Icons" />
-</p>
+<div align="center">
 
-<br/>
+**Frontend & UI**
 
-<p align="center">
-  <b>Backend, AI & Data</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,firebase,mysql,numpy,pandas&amp;theme=dark" alt="Backend Icons" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,flutter,figma&amp;theme=dark" alt="Frontend Icons" />
 
-<br/>
+<br/><br/>
 
-<p align="center">
-  <b>DevOps & Developer Tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,vercel&amp;theme=dark" alt="Tools Icons" />
-</p>
+**Backend, AI & Data**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,firebase,mysql,pytorch,tensorflow&amp;theme=dark" alt="Backend AI Data Icons" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-LLMs_%26_RAG-E11D48?style=for-the-badge&labelColor=161b22" alt="LLMs" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/AI-Generative_AI-F8FAFC?style=for-the-badge&labelColor=161b22" alt="Generative AI" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/BI-Power_BI-E11D48?style=for-the-badge&labelColor=161b22" alt="Power BI" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/BI-Tableau-F8FAFC?style=for-the-badge&labelColor=161b22" alt="Tableau" />
-</p>
+<br/><br/>
+
+![NumPy](https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&amp;logo=numpy&amp;logoColor=F8FAFC)
+&nbsp;
+![Pandas](https://img.shields.io/badge/Pandas-161b22?style=for-the-badge&amp;logo=pandas&amp;logoColor=E11D48)
+&nbsp;
+![LLMs & RAG](https://img.shields.io/badge/LLMs_%26_RAG-E11D48?style=for-the-badge&amp;logo=openai&amp;logoColor=white)
+&nbsp;
+![Generative AI](https://img.shields.io/badge/Generative_AI-F8FAFC?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=0d1117)
+
+<br/><br/>
+
+**DevOps & Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,vercel&amp;theme=dark" alt="Tools Icons" />
+
+<br/><br/>
+
+![Power BI](https://img.shields.io/badge/Power_BI-E11D48?style=for-the-badge&amp;logo=powerbi&amp;logoColor=white)
+&nbsp;
+![Tableau](https://img.shields.io/badge/Tableau-F8FAFC?style=for-the-badge&amp;logo=tableau&amp;logoColor=0d1117)
+
+</div>
 
 ---
 
@@ -87,7 +92,7 @@
 Chat with any GitHub repository in plain English. Parses codebases, explores project files, and generates context-aware LLM responses.  
 <img src="https://skillicons.dev/icons?i=python,fastapi,vercel&amp;theme=dark" height="32" alt="RepoChat Icons" />
 &nbsp;&nbsp;
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&logo=vercel&logoColor=white)](https://repochat-11.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&amp;logo=vercel&amp;logoColor=white)](https://repochat-11.vercel.app/)
 
 <br/>
 
@@ -95,7 +100,7 @@ Chat with any GitHub repository in plain English. Parses codebases, explores pro
 Connects blood donors and recipients across cities with OTP authentication, Firebase real-time storage, and automated SMS alerts.  
 <img src="https://skillicons.dev/icons?i=html,css,js,firebase&amp;theme=dark" height="32" alt="Sevagan Icons" />
 &nbsp;&nbsp;
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&logo=github&logoColor=white)](https://irfan1136.github.io/sevagan36/)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://irfan1136.github.io/sevagan36/)
 
 <br/>
 
@@ -103,7 +108,7 @@ Connects blood donors and recipients across cities with OTP authentication, Fire
 Full-stack platform built with Firebase Firestore, Vercel serverless functions, an authenticated admin panel, and a lightbox achievement gallery.  
 <img src="https://skillicons.dev/icons?i=react,firebase,vercel&amp;theme=dark" height="32" alt="Teclipse Icons" />
 &nbsp;&nbsp;
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://teclipse.in)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-E11D48?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white)](https://teclipse.in)
 
 <br/>
 
@@ -138,50 +143,61 @@ Habit tracker structured around four seasonal arcs with a crimson/black UI and a
 
 ## 📊 GitHub Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=irfan1136&amp;background=161b22&amp;border=30363d&amp;stroke=30363d&amp;ring=E11D48&amp;fire=F8FAFC&amp;currStreakNum=F8FAFC&amp;currStreakLabel=E11D48&amp;sideNums=ffffff&amp;sideLabels=9ca3af&amp;dates=6b7280&amp;card_width=640&amp;border_radius=12" alt="GitHub Streak" />
-</p>
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=irfan1136&amp;background=161b22&amp;border=30363d&amp;stroke=30363d&amp;ring=E11D48&amp;fire=F8FAFC&amp;currStreakNum=F8FAFC&amp;currStreakLabel=E11D48&amp;sideNums=ffffff&amp;sideLabels=9ca3af&amp;dates=6b7280&amp;card_width=640&amp;border_radius=12" alt="GitHub Streak" />
+
+</div>
 
 ---
 
 ## 🏆 Achievements & Certifications
 
+### 🎖️ Honors & Competitions
 * 🥇 **1st Prize** — PPT Presentation & Project Expo *(College-Level Technical Event)*
 * 🥈 **2nd Prize** — Project Fiesta, Engineers' Day *(Al-Ameen Engineering College)*
 * 💻 **Hackathon Participant** — AIM'25 *(Infynd Pvt. Ltd.)*
 
 <br/>
 
-<p align="center">
-  <a href="https://skills.yourlearning.ibm.com/certificate/share/425a8783a1ewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICI4ODMyMTI2UkVHIiwKICAib2JqZWN0SWQiIDogIlBMQU4tQkFFRkNDQUFENTIwIgp9607f14cb96-10"><img src="https://img.shields.io/badge/-161b22?style=for-the-badge&amp;logo=ibm&amp;logoColor=E11D48" alt="IBM Certificate" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.udemy.com/certificate/UC-eaafda9f-3b19-4d42-8941-1be4018cae93/"><img src="https://img.shields.io/badge/-161b22?style=for-the-badge&amp;logo=react&amp;logoColor=F8FAFC" alt="React Certificate" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.udemy.com/certificate/UC-e4784877-0dd5-453c-aa13-95664ef2f270/"><img src="https://img.shields.io/badge/-161b22?style=for-the-badge&amp;logo=javascript&amp;logoColor=E11D48" alt="JavaScript Certificate" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.udemy.com/certificate/UC-a1932b27-25f9-47a6-bb4d-e4be0a159e47/"><img src="https://img.shields.io/badge/-161b22?style=for-the-badge&amp;logo=powerbi&amp;logoColor=F8FAFC" alt="Power BI Certificate" /></a>
-  &nbsp;&nbsp;
-  <a href="https://learn.eccouncil.org/certificate/167df997-6b45-4c06-ae6b-5d2ef38466c0"><img src="https://img.shields.io/badge/-161b22?style=for-the-badge&amp;logo=codeigniter&amp;logoColor=E11D48" alt="EC-Council Certificate" /></a>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/-161b22?style=for-the-badge&amp;logo=html5&amp;logoColor=F8FAFC" alt="HTML CSS Certificate" />
-</p>
+### 📜 Verified Certifications *(Click any badge to verify)*
+
+<div align="center">
+
+[![IBM Generative AI](https://img.shields.io/badge/IBM-Generative_AI-E11D48?style=for-the-badge&amp;logo=ibm&amp;logoColor=white&amp;labelColor=161b22)](https://skills.yourlearning.ibm.com/certificate/share/425a8783a1ewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICI4ODMyMTI2UkVHIiwKICAib2JqZWN0SWQiIDogIlBMQU4tQkFFRkNDQUFENTIwIgp9607f14cb96-10)
+&nbsp;
+[![Udemy React.js](https://img.shields.io/badge/Udemy-React.js-F8FAFC?style=for-the-badge&amp;logo=react&amp;logoColor=0d1117&amp;labelColor=161b22)](https://www.udemy.com/certificate/UC-eaafda9f-3b19-4d42-8941-1be4018cae93/)
+&nbsp;
+[![Udemy JavaScript](https://img.shields.io/badge/Udemy-JavaScript-E11D48?style=for-the-badge&amp;logo=javascript&amp;logoColor=white&amp;labelColor=161b22)](https://www.udemy.com/certificate/UC-e4784877-0dd5-453c-aa13-95664ef2f270/)
+
+<br/>
+
+[![Udemy Power BI](https://img.shields.io/badge/Udemy-Power_BI-F8FAFC?style=for-the-badge&amp;logo=powerbi&amp;logoColor=0d1117&amp;labelColor=161b22)](https://www.udemy.com/certificate/UC-a1932b27-25f9-47a6-bb4d-e4be0a159e47/)
+&nbsp;
+[![EC-Council Brackets](https://img.shields.io/badge/EC--Council-Brackets-E11D48?style=for-the-badge&amp;logo=codeigniter&amp;logoColor=white&amp;labelColor=161b22)](https://learn.eccouncil.org/certificate/167df997-6b45-4c06-ae6b-5d2ef38466c0)
+&nbsp;
+![Udemy HTML & CSS](https://img.shields.io/badge/Udemy-HTML_%26_CSS-F8FAFC?style=for-the-badge&amp;logo=html5&amp;logoColor=0d1117&amp;labelColor=161b22)
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-irfan-m-129315290/"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:mohamedirfan3605@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&amp;theme=dark" alt="Email" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/irfan1136"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://irfan1136.github.io/portfolio11/"><img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" alt="Portfolio" /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=3000&amp;pause=900&amp;color=F8FAFC&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=%3E_Thanks+for+visiting+%E2%80%94+let's+build+impactful+software!;%3E_Open+to+Software%2C+Python+%26+Gen-AI+Developer+opportunities" alt="Footer Typing" />
-</p>
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin&amp;theme=dark)](https://www.linkedin.com/in/mohamed-irfan-m-129315290/)
+&nbsp;&nbsp;&nbsp;
+[![Email](https://skillicons.dev/icons?i=gmail&amp;theme=dark)](mailto:mohamedirfan3605@gmail.com)
+&nbsp;&nbsp;&nbsp;
+[![GitHub](https://skillicons.dev/icons?i=github&amp;theme=dark)](https://github.com/irfan1136)
+&nbsp;&nbsp;&nbsp;
+[![Portfolio](https://skillicons.dev/icons?i=vercel&amp;theme=dark)](https://irfan1136.github.io/portfolio11/)
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=15&amp;duration=3000&amp;pause=900&amp;color=F8FAFC&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=%3E_Thanks+for+visiting+%E2%80%94+let's+build+impactful+software!;%3E_Open+to+Software%2C+Python+%26+Gen-AI+Developer+opportunities" alt="Footer Typing" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:e11d48,40:1f2937,100:0d1117&amp;height=115&amp;section=footer&amp;animation=fadeIn" width="100%" alt="Footer Banner" />
+
+</div>
